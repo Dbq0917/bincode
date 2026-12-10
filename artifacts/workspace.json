@@ -1,0 +1,17 @@
+{
+  "root": "/home/feedback/feedback/uidreczz28jTPT6jeUg",
+  "B": "/home/feedback/feedback/uidreczz28jTPT6jeUg",
+  "sha": "163394c6b21fa877193eb50e134928d2a271e9e5",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "bincode-org",
+    "repo": "bincode",
+    "sha": "163394c6b21fa877193eb50e134928d2a271e9e5"
+  },
+  "fork": {
+    "owner": "Dbq0917",
+    "repo": "bincode",
+    "cloneUrl": "https://github.com/Dbq0917/bincode.git"
+  },
+  "at": "2026-12-10T02:08:30.459Z"
+}
